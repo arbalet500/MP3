@@ -1,1 +1,10 @@
-
+dota2.com
+steamcommunity.com
+steampowered.com
+steamusercontent.com
+steamstatic.com
+steamuserimages-a.akamaihd.net
+steamcommunity-a.akamaihd.net
+steamcdn-a.akamaihd.net
+steamstore-a.akamaihd.net
+steamvideo-a.akamaihd.net
